@@ -1,26 +1,14 @@
-# Imprementações CG
+🧩 Implementação 5 — Quadtree com Canvas 2D
 
-### Implementação 1. OpenGL com GLUT ou GLFW
+Projeto desenvolvido como parte do Trabalho N1 da disciplina de Computação Gráfica.
+Esta implementação representa uma estrutura de Quadtree utilizando HTML5 e Canvas 2D, permitindo subdivisões dinâmicas por meio de cliques do usuário.
 
-* **Descrição:** Alguma coisa
+🎯 Objetivo
 
-  
-### Implementação 2. Interpolação de Cores #A
+Implementar uma Quadtree interativa, onde o usuário pode clicar em qualquer quadrante da tela e o mesmo será subdividido em quatro novos quadrantes, de forma recursiva.
+A proposta visa compreender os conceitos de subdivisão espacial e representação hierárquica de regiões 2D.
 
-* **Descrição:** Alguma coisa
+🧠 Conceito Teórico
 
-
-### Implementação 4. Gráficos 2D com Cairo ou Canvas 2D
-
-* **Descrição:** Alguma coisa
-
-
-### Implementação 5. Quadtree com Cairo ou Canvas 2D
-
-* **Descrição:** Alguma coisa
-
-
-### Implementação 7. Pequeno Jogo 2D de Sprites e Tiles
-
-* **Descrição:** Implementação em Pygame de um jogo Sokoban, utilizando mapa de tiles e sprite; a aplicação conta as aventuras de 2 ursos.
-* **Disponível em:** [Beartales](https://github.com/Grizzlyess/Beartales)
+Uma Quadtree é uma estrutura de dados hierárquica usada para dividir recursivamente uma região bidimensional em quatro partes iguais.
+É amplamente utilizada em computação gráfica, compressão de imagens, detecção de colisão e renderização adaptativa.
